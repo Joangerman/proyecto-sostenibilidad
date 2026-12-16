@@ -10,9 +10,7 @@ Sistema per reduir el consum d'aigua al campus de la UAB mitjançant sensors de 
 |---|---|
 | Prototip (dashboard) | [prototip/index.html](prototip/index.html) · web: *enllaç de GitHub Pages* |
 | Presentació | [PDF](presentacio/Aigua_UAB_presentacio.pdf) · [PowerPoint](presentacio/Aigua_UAB_presentacio.pptx) |
-| Fase 2 · Disseny i pla de gestió | [Text](fases/fase2_disseny_i_pla_de_gestio.md) · [PDF amb diagrames](fases/fase2_disseny_i_pla_de_gestio.pdf) |
-| Fase 3 · Costos, riscos i impacte | [Text](fases/fase3_costos_riscos_i_impacte.md) · [PDF amb diagrames](fases/fase3_costos_riscos_i_impacte.pdf) |
-| Fase 4 · Actors, governança i comunicació | [Text](fases/fase4_actors_governanca_i_comunicacio.md) · [PDF amb diagrames](fases/fase4_actors_governanca_i_comunicacio.pdf) |
+| Fases 2, 3 i 4 | [Document complet (PDF)](fases/Fases_2_3_4_Aigua_UAB.pdf) |
 | Guió de l'exposició | [10 minuts + preguntes](presentacio/guio_exposicio_10_minuts.md) |
 
 ## Estat del projecte
