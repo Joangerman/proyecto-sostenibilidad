@@ -29,10 +29,24 @@ Sistema per reduir el consum d'aigua al campus de la UAB mitjançant sensors de 
 ## Prototip del dashboard
 
 Obre `dashboard_aigua_uab.html` amb doble clic (necessita connexió a internet per a les llibreries i el mapa base).
+Arquitectura prevista en una implantació real: sensors, passarel·les LoRaWAN, plataforma (servidors de la UAB, programari lliure) i dashboard.
 
 > **Les dades són simulades.** S'han creat per mostrar el funcionament de l'eina i no representen consums reals de la UAB. Les ubicacions al mapa són orientatives.
 
 El prototip inclou mapa del campus, indicadors clau, evolució diària, perfil horari, comparació entre zones, filtres per zona i període, i un panell d'alertes. Les regles de detecció són: consum nocturn sostingut (possible fuita), pic puntual i reg fora de pauta. S'han introduït tres anomalies a propòsit per demostrar que el sistema les detecta.
+
+## Resultats clau de l'estudi (escenari central)
+
+| Concepte | Valor |
+|----------|-------|
+| Inversió inicial (campus complet) | 34.760 € |
+| Manteniment anual | 3.000 €/any |
+| Consum evitat (5 %) | 6.500 m³/any |
+| Estalvi brut | 28.600 €/any |
+| Retorn de la inversió | 1,4 anys |
+| Emissions evitades | 3,4 t CO₂e/any |
+
+Són estimacions de l'equip (escenaris del 3 %, 5 % i 8 %) que un pilot hauria de confirmar.
 
 ## Criteris mínims d'èxit
 
@@ -96,7 +110,10 @@ gantt
     Assaig i revisió final         :c5, 2026-12-14, 1d
     Entrega i presentació          :milestone, m1, 2026-12-15, 0d
 ```
+Fites clau: fi del disseny del sistema (17/11), dashboard acabat (02/12), web publicada (04/12), memòria acabada (10/12) i entrega i presentació (17/12).
+
 
 ## Fonts i llicències
 
 Mapa base: OpenFreeMap, © OpenStreetMap. Llibreries: MapLibre GL JS i Chart.js (CDN jsDelivr).
+- Dades de consum i política de l'aigua: web de la UAB.
