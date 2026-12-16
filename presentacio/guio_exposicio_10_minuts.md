@@ -93,7 +93,7 @@ Per a cada activitat hem estimat una durada optimista, una probable i una pessim
 
 ### 9 · Equip i responsabilitats · Gerard · 0:20
 
-En Joan coordina i aprova totes les entregues. Cadascú lidera una àrea, i a la matriu RACI es veu que cada tasca té un sol responsable de fer-la.
+En Joan coordina i aprova totes les entregues. Cadascú lidera una àrea, i a la matriu RACI es veu que cada tasca té una persona que la fa i només una que l'aprova, que és en Joan.
 
 ### 10 · Costos · Gerard · 0:25
 
