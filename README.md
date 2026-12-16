@@ -8,7 +8,7 @@ Sistema per reduir el consum d'aigua al campus de la UAB mitjançant sensors de 
 
 | Què | On |
 |---|---|
-| Prototip (dashboard) | [prototip/index.html](prototip/index.html) · web: *enllaç de GitHub Pages* |
+| Prototip (dashboard) | **[Obre el dashboard (GitHub Pages)](https://joangerman.github.io/proyecto-sostenibilidad/prototip/)** · codi: [prototip/index.html](prototip/index.html) |
 | Presentació | [PDF](presentacio/Aigua_UAB_presentacio.pdf) · [PowerPoint](presentacio/Aigua_UAB_presentacio.pptx) |
 | Fases 2, 3 i 4 | [Document complet (PDF)](fases/Fases_2_3_4_Aigua_UAB.pdf) |
 | Guió de l'exposició | [10 minuts + preguntes](presentacio/guio_exposicio_10_minuts.md) |
