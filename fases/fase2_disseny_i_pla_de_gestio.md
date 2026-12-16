@@ -59,11 +59,11 @@ El projecte lliura nou entregables, l'últim el 15 de desembre de 2026.
 
 ## 4. Estructura de desglossament del treball (WBS)
 
-El projecte es divideix en 8 paquets de treball: les 7 etapes del README més un paquet transversal de gestió del projecte.
+Hem dividit tota la feina en 8 paquets i 23 tasques. Els set primers paquets són les etapes que marca el README, i el vuitè recull la gestió del projecte, que va de principi a fi del curs.
 
 *Diagrama: El projecte es divideix en 8 paquets de treball i 23 tasques (WBS · 8 paquets de treball, 23 tasques). Es pot veure al [PDF d'aquesta fase](fase2_disseny_i_pla_de_gestio.pdf).*
 
-Cada tasca de la WBS és una targeta al GitHub Project, amb les dates «Inici» i «Fi» del seu paquet.
+Cada tasca té la seva targeta al GitHub Project, amb un responsable i les dates d'inici i fi del paquet on pertany. Així, el Kanban i la WBS sempre diuen el mateix.
 
 ## 5. Activitats i recursos
 
@@ -83,17 +83,17 @@ Les activitats detallades són els paquets de treball de la WBS (apartat 4), amb
 
 ## 6. Cronograma (diagrama de Gantt)
 
-El treball va del 26 d'octubre al 15 de desembre de 2026 i les etapes se solapen per guanyar temps: el dashboard i les alertes avancen en paral·lel, i la memòria comença abans que acabi l'avaluació.
+Tenim set setmanes, del 26 d'octubre al 15 de desembre de 2026. Com que el temps és just, hem fet que algunes etapes vagin alhora: el dashboard i les alertes es fan en paral·lel, i la memòria es comença a escriure mentre encara s'acaba l'avaluació.
 
 *Diagrama: Set setmanes de treball fins a l'entrega del 15 de desembre (Gantt · 26/10 – 15/12/2026). Es pot veure al [PDF d'aquesta fase](fase2_disseny_i_pla_de_gestio.pdf).*
 
-Les mateixes dates estan als camps «Inici» i «Fi» de les targetes del GitHub Project, i la vista Roadmap mostra aquest mateix Gantt.
+Les dates de cada paquet són les mateixes que hi ha als camps «Inici» i «Fi» de les targetes del GitHub Project. Per això la vista Roadmap del Project ensenya aquest mateix Gantt i el podem anar actualitzant cada setmana.
 
 ## 7. PERT i camí crític
 
-El projecte dura 46,5 dies esperats dels 50 disponibles (26/10 – 15/12), i hi ha un 95 % de probabilitat d'acabar a temps. El camí crític és A → C → D → E → F → H → I → K → M: un retard en qualsevol d'aquestes activitats endarrereix l'entrega.
+Segons el PERT, el projecte necessita 46,5 dies i en tenim 50 (del 26/10 al 15/12), així que la probabilitat d'acabar a temps és d'un 95 %. El camí crític és A → C → D → E → F → H → I → K → M: si qualsevol d'aquestes activitats es retarda, també es retarda l'entrega.
 
-Per a cada activitat s'estimen tres durades en dies (optimista *o*, més probable *m* i pessimista *p*) i es calcula la durada esperada:
+Per a cada activitat hem posat tres durades en dies: l'optimista (*o*), la més probable (*m*) i la pessimista (*p*). Amb aquestes calculem la durada esperada i la variància:
 
 ```latex
 t_e = \frac{o + 4m + p}{6} \qquad \sigma^2 = \left(\frac{p - o}{6}\right)^2
@@ -117,22 +117,24 @@ t_e = \frac{o + 4m + p}{6} \qquad \sigma^2 = \left(\frac{p - o}{6}\right)^2
 
 *Diagrama: Camí crític: 46,5 dies dels 50 disponibles (3,5 dies de marge) (Xarxa PERT · 13 activitats, camí crític en blau). Es pot veure al [PDF d'aquesta fase](fase2_disseny_i_pla_de_gestio.pdf).*
 
-**Probabilitat d'acabar a temps.** La variància del camí crític és 4,42 (σ = 2,1 dies). Amb 50 dies disponibles, Z = (50 − 46,5) / 2,1 = 1,67, que correspon a un 95 % de probabilitat d'entregar a temps.
+**Probabilitat d'acabar a temps.** Si sumem les variàncies de les activitats del camí crític dona 4,42, i per tant σ = 2,1 dies. Amb 50 dies disponibles, Z = (50 − 46,5) / 2,1 = 1,67, que equival a un 95 % de probabilitat d'arribar a temps.
 
-El PERT suposa que cada activitat comença quan acaben les anteriors; el Gantt solapa algunes etapes, per això les dates no coincideixen exactament. El paquet 8 (gestió del projecte) és transversal i no entra a la xarxa.
+**Marges.** Hi ha quatre activitats que no són crítiques i, per tant, tenen marge: B (31,8 dies), J (10,2), G (4,2) i L (3,2). La B en té molt perquè només la necessita la web (J), que va al final.
+
+**Notes.** Els 46,5 dies surten de sumar les durades sense arrodonir. Si es fa amb els valors de la taula, que ja estan arrodonits a un decimal, dona 46,7. El PERT també suposa que cada activitat no comença fins que s'acaben les anteriors, però al Gantt n'hem solapat algunes, i per això les dates no coincideixen del tot. El paquet 8 (gestió del projecte) dura tot el curs, i per això no surt a la xarxa.
 
 ## 8. Estructura organitzativa i matriu RACI
 
-L'equip té una estructura plana amb una coordinació: Joan coordina i aprova cada entrega, i Pol, Daniel i Gerard lideren cadascun la seva àrea. Les decisions importants es prenen entre tots a la reunió setmanal.
+L'equip funciona de manera plana, amb una persona que coordina. Joan s'encarrega de la coordinació i dona el vistiplau a cada entrega. Pol, Daniel i Gerard porten cadascun una àrea. Les decisions importants les prenem tots junts a la reunió setmanal.
 
 | Membre | Rol | Àrea que lidera |
 | --- | --- | --- |
 | Joan German | Coordinació i repositori | Gestió del projecte, GitHub, entregues |
-| Pol Gamez | Recerca i contingut | Recerca, objectius, dashboard, memòria |
-| Daniel Tormo | Dades i pàgina web | Criteris d'èxit, arquitectura de dades, alertes, web |
+| Pol Gamez | Recerca i producte | Recerca, objectius, dashboard, memòria |
+| Daniel Tormo | Dades i alertes | Criteris d'èxit, arquitectura de dades, alertes, web |
 | Gerard Rios | Planificació i avaluació | Gantt i Kanban, sensors, avaluació, presentació |
 
-**Matriu RACI.** R = fa la feina · A = respon del resultat i l'aprova (només un per tasca) · C = consultat · I = informat.
+**Matriu RACI.** R és qui fa la feina. A és qui respon del resultat i l'aprova, i només n'hi ha un per tasca. C és qui es consulta i I és qui rep la informació.
 
 | Tasca | Joan | Pol | Daniel | Gerard |
 | --- | --- | --- | --- | --- |
@@ -150,6 +152,8 @@ L'equip té una estructura plana amb una coordinació: Joan coordina i aprova ca
 | Memòria final | A | R | C | C |
 | Presentació | A | C | C | R |
 | Entrega al Campus Virtual | A/R | I | I | I |
+
+Joan és la A de totes les tasques perquè fa de coordinador i és qui aprova cada entrega. La feina en si (la R) està repartida entre els quatre segons l'àrea de cadascú.
 
 ## 9. Pla d'implementació
 
