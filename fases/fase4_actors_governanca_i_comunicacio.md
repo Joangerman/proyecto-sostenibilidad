@@ -26,6 +26,8 @@ El projecte depèn sobretot de quatre actors interns de la UAB, que tenen les da
 | E5 | Proveïdors de sensors i instal·ladors | Extern | Vendre i mantenir equips | Subministrament i instal·lació | Baix |
 | E6 | Altres universitats i municipis | Extern | Copiar solucions que funcionin | Possibles replicadors del model | Baix |
 
+**Com llegir la taula.** A1–A9 són actors interns de la UAB i E1–E6, externs. El poder indica la capacitat de l'actor per aprovar, finançar o bloquejar el projecte (alt, mitjà o baix).
+
 ## 2. Mapa d'actors (poder × interès)
 
 Les quatre unitats que decideixen i operen el sistema (A2–A5) tenen alt poder i alt interès, i són les que cal implicar des del primer dia. La posició de cada actor és una valoració de l'equip.
@@ -38,6 +40,8 @@ Les quatre unitats que decideixen i operen el sistema (A2–A5) tenen alt poder 
 | **Mantenir satisfets** (A1, A6, E1, E2, E4) | Donar-los la informació que necessiten per dir que sí | Informe executiu amb costos i estalvi; reunions puntuals; Aigües de Barcelona com a convidada al comitè |
 | **Mantenir informats** (A7–A9, E6) | Explicar el projecte i recollir propostes | Informes per edifici, web, campanya a la comunitat, codi obert |
 | **Seguiment mínim** (E3, E5) | Contactar-los quan calgui | Proveïdors en la compra; l'Ajuntament si es busquen ajuts conjunts |
+
+El mapa s'ha de revisar en acabar el pilot: si l'Ajuntament de Cerdanyola (E3) entra com a soci per demanar ajuts del PERTE de l'aigua, passaria al quadrant *Mantenir satisfets*.
 
 ## 3. Model de governança
 
