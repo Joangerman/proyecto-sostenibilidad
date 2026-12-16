@@ -4,6 +4,14 @@ Proposta de projecte · Grau en Gestió de Ciutats Intel·ligents i Sostenibles 
 
 Sistema per reduir el consum d'aigua al campus de la UAB mitjançant sensors de consum i fuites, i un dashboard per visualitzar les dades i detectar consums anòmals.
 
+## Estat del projecte
+# Fase	        Contingut	                                                                     Estat
+    1	        Repte, objectius, criteris d'èxit i rols (aquest README)	                      Fet
+    2	        Disseny i pla de gestió: Charter, WBS, Gantt, PERT, RACI i pla d'implementació	  Fet
+    3	        Costos, riscos i impacte	                                                      Fet
+    4	        Actors, governança i comunicació	                                              Fet
+    5	        Prototip del dashboard amb panell d'alertes	                                      Fet
+ 
 ## Objectius i finalitat
 
 **Problema.** Avui l'aigua del campus es gestiona sobretot amb lectures globals i revisions puntuals, de manera que una fuita o un consum excessiu pot passar setmanes sense detectar-se. En un context de sequera recurrent a Catalunya, cada metre cúbic perdut té un cost econòmic i ambiental evitable.
